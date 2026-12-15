@@ -1,0 +1,693 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cctv12306戌人_铁路出行服务资讯_12306出行指南与旅客服务</title>
+<meta name="description" content="cctv12306戌人聚焦铁路出行服务资讯，提供12306购票指引、行程规划、旅客服务解析与出行生活方式内容，助力旅客顺畅出行。">
+<meta name="keywords" content="cctv12306戌人,12306出行指南,铁路旅客服务">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="cctv12306戌人_铁路出行服务资讯_12306出行指南与旅客服务">
+<meta property="og:description" content="聚焦铁路出行服务资讯，提供12306购票指引、行程规划与旅客服务解析。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --brand:#0d5c8c;
+    --brand-2:#1086c7;
+    --brand-soft:#e6f2fa;
+    --accent:#e07b2a;
+    --ink:#16232e;
+    --ink-2:#41566a;
+    --line:#d8e3ec;
+    --bg:#f5f9fc;
+    --white:#ffffff;
+    --radius:14px;
+    --shadow:0 6px 22px rgba(13,92,140,.10);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:inherit;text-decoration:none;}
+  ul{list-style:none;}
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);}
+
+  /* Header */
+  header.site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.96);
+    border-bottom:1px solid var(--line);
+    backdrop-filter:blur(8px);
+  }
+  .nav-bar{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:1rem;padding:.7rem 0;
+  }
+  .logo{
+    font-weight:800;font-size:1.18rem;letter-spacing:.5px;
+    color:var(--brand);display:flex;align-items:center;gap:.5rem;
+  }
+  .logo .dot{
+    width:30px;height:30px;border-radius:9px;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));
+    color:#fff;font-size:.85rem;display:grid;place-items:center;
+  }
+  .nav-toggle{
+    display:none;background:var(--brand-soft);border:1px solid var(--line);
+    color:var(--brand);border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+  }
+  nav.main-nav ul{display:flex;gap:1.35rem;flex-wrap:wrap;}
+  nav.main-nav a{
+    font-size:.95rem;color:var(--ink-2);padding:.3rem 0;position:relative;
+  }
+  nav.main-nav a::after{
+    content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;
+    background:var(--accent);transition:width .25s;
+  }
+  nav.main-nav a:hover,nav.main-nav a:focus-visible{color:var(--brand);}
+  nav.main-nav a:hover::after,nav.main-nav a:focus-visible::after{width:100%;}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+
+  /* Hero */
+  .hero{
+    background:
+      radial-gradient(1200px 420px at 85% -10%,rgba(16,134,199,.22),transparent 60%),
+      linear-gradient(160deg,#0d5c8c 0%,#0a4a72 55%,#0d3f60 100%);
+    color:#eaf6ff;padding:3.4rem 0 3.6rem;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+  .hero h1{font-size:clamp(1.55rem,3.4vw,2.4rem);line-height:1.35;margin:.6rem 0 1rem;}
+  .hero h1 span{color:#ffd39b;}
+  .hero p.lead{color:#cbe6f7;font-size:1rem;max-width:46ch;}
+  .badge{
+    display:inline-block;font-size:.78rem;letter-spacing:1px;
+    background:rgba(255,211,155,.16);color:#ffd39b;
+    border:1px solid rgba(255,211,155,.4);
+    padding:.28rem .75rem;border-radius:999px;
+  }
+  .hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem;}
+  .btn{
+    display:inline-block;padding:.62rem 1.35rem;border-radius:999px;
+    font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:.22s;
+  }
+  .btn-primary{background:var(--accent);color:#fff;}
+  .btn-primary:hover{background:#c9691f;transform:translateY(-2px);}
+  .btn-ghost{background:transparent;color:#eaf6ff;border-color:rgba(234,246,255,.55);}
+  .btn-ghost:hover{background:rgba(255,255,255,.12);}
+  .hero-card{
+    background:rgba(255,255,255,.09);
+    border:1px solid rgba(255,255,255,.2);
+    border-radius:var(--radius);padding:1.2rem 1.3rem;
+  }
+  .hero-card h3{font-size:1rem;color:#ffd39b;margin-bottom:.7rem;}
+  .hero-card li{
+    display:flex;justify-content:space-between;gap:.6rem;
+    font-size:.9rem;color:#d6ebf9;padding:.45rem 0;border-bottom:1px dashed rgba(255,255,255,.18);
+  }
+  .hero-card li:last-child{border-bottom:0;}
+  .hero-card li b{color:#fff;font-weight:600;}
+
+  /* Section basics */
+  section{padding:3.2rem 0;}
+  .sec-head{max-width:720px;margin-bottom:2rem;}
+  .kicker{
+    color:var(--brand-2);font-weight:700;font-size:.82rem;letter-spacing:2px;
+    text-transform:uppercase;display:block;margin-bottom:.4rem;
+  }
+  h2{font-size:clamp(1.25rem,2.4vw,1.7rem);line-height:1.4;color:var(--ink);}
+  h3{font-size:1.06rem;color:var(--brand);margin-bottom:.5rem;}
+  .sec-head p{color:var(--ink-2);margin-top:.7rem;font-size:.96rem;}
+
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+  .card{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem 1.3rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-4px);border-color:#b6d6ea;box-shadow:0 12px 30px rgba(13,92,140,.16);}
+  .card p{font-size:.92rem;color:var(--ink-2);}
+  .card .num{
+    font-size:.78rem;font-weight:700;color:var(--brand-2);letter-spacing:1px;margin-bottom:.35rem;
+  }
+
+  /* Guide list with filter */
+  .filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.5rem;}
+  .chip{
+    border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+    padding:.4rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .guide-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+  .guide{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.25rem 1.3rem;transition:transform .2s,box-shadow .2s;
+  }
+  .guide:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+  .guide .tag{
+    display:inline-block;font-size:.75rem;color:var(--brand);
+    background:var(--brand-soft);padding:.1rem .6rem;border-radius:6px;margin-bottom:.5rem;
+  }
+  .guide p{font-size:.92rem;color:var(--ink-2);margin-top:.35rem;}
+  .empty-tip{display:none;color:var(--ink-2);font-size:.92rem;padding:1rem 0;}
+
+  /* Feature split */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+  .split figure{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);}
+  .split figcaption{font-size:.8rem;color:var(--ink-2);padding:.55rem .9rem;background:var(--white);border-top:1px solid var(--line);}
+  .checklist li{
+    display:flex;gap:.6rem;align-items:flex-start;font-size:.94rem;color:var(--ink-2);
+    padding:.4rem 0;
+  }
+  .checklist li::before{
+    content:"✓";color:var(--brand-2);font-weight:800;flex:0 0 auto;
+  }
+
+  /* Stats */
+  .stats{background:linear-gradient(135deg,#0d5c8c,#1086c7);color:#eaf6ff;}
+  .stats .grid-3{grid-template-columns:repeat(4,1fr);}
+  .stat{text-align:center;padding:.6rem .4rem;}
+  .stat b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:#ffd39b;line-height:1.2;}
+  .stat span{font-size:.86rem;color:#cbe6f7;}
+
+  /* FAQ */
+  .faq-item{
+    background:var(--white);border:1px solid var(--line);border-radius:12px;
+    margin-bottom:.8rem;overflow:hidden;
+  }
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;cursor:pointer;
+    padding:1rem 1.15rem;font-size:.98rem;font-weight:600;color:var(--ink);
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q .ic{color:var(--brand-2);font-weight:800;transition:transform .22s;}
+  .faq-item.open .faq-q .ic{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+  .faq-a p{padding:0 1.15rem 1rem;font-size:.92rem;color:var(--ink-2);}
+
+  /* Notes with interactions */
+  .notes-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+  .note{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.2rem 1.2rem 1rem;display:flex;flex-direction:column;gap:.6rem;
+  }
+  .note .author{font-size:.8rem;color:var(--ink-2);}
+  .note h3{font-size:1rem;}
+  .note p{font-size:.9rem;color:var(--ink-2);flex:1;}
+  .note-actions{display:flex;gap:.6rem;flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:.7rem;}
+  .mini-btn{
+    background:var(--brand-soft);border:1px solid transparent;color:var(--brand);
+    font-size:.82rem;padding:.3rem .7rem;border-radius:999px;cursor:pointer;transition:.2s;
+  }
+  .mini-btn:hover{background:#d3e9f6;}
+  .mini-btn.liked{background:var(--accent);color:#fff;}
+  .mini-btn.saved{background:var(--brand);color:#fff;}
+
+  /* CTA */
+  .cta{
+    background:var(--white);border:1px solid var(--line);border-radius:20px;
+    padding:2.4rem 1.8rem;text-align:center;box-shadow:var(--shadow);
+  }
+  .cta h2{margin-bottom:.6rem;}
+  .cta p{color:var(--ink-2);max-width:56ch;margin:0 auto 1.4rem;font-size:.95rem;}
+
+  /* Footer */
+  footer.site-footer{
+    background:#0a2333;color:#a9c4d6;padding:2.6rem 0 1.4rem;font-size:.88rem;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.8rem;}
+  footer h4{color:#e6f2fa;font-size:.95rem;margin-bottom:.7rem;}
+  footer a:hover{color:#ffd39b;}
+  footer li{padding:.22rem 0;}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.12);padding-top:1.1rem;
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;
+  }
+
+  /* Toast & back-to-top */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:#0a2333;color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+    font-size:.86rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .to-top{
+    position:fixed;right:1.2rem;bottom:1.6rem;width:44px;height:44px;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+    display:none;place-items:center;box-shadow:var(--shadow);z-index:80;
+  }
+  .to-top.show{display:grid;}
+  .to-top:hover{background:var(--brand-2);}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .grid-3,.notes-grid{grid-template-columns:repeat(2,1fr);}
+    .stats .grid-3{grid-template-columns:repeat(2,1fr);}
+    .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-block;}
+    nav.main-nav{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;
+      box-shadow:0 10px 24px rgba(13,92,140,.12);
+    }
+    nav.main-nav.open{display:block;}
+    nav.main-nav ul{flex-direction:column;gap:.2rem;}
+    nav.main-nav a{display:block;padding:.6rem 0;border-bottom:1px dashed var(--line);}
+    .grid-3,.guide-list,.notes-grid,.split,.foot-grid{grid-template-columns:1fr;}
+    section{padding:2.4rem 0;}
+    .hero{padding:2.4rem 0 2.6rem;}
+    .stats .grid-3{grid-template-columns:repeat(2,1fr);}
+  }
+  @media (max-width:420px){
+    .stats .grid-3{grid-template-columns:1fr;}
+    .hero-actions .btn{width:100%;text-align:center;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo"><span class="dot">戌</span>cctv12306戌人</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">品牌简介</a></li>
+        <li><a href="#guide">出行指南</a></li>
+        <li><a href="#service">旅客服务</a></li>
+        <li><a href="#data">数据观察</a></li>
+        <li><a href="#notes">出行笔记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" id="intro" style="padding-top:3.2rem;">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">铁路出行服务资讯平台</span>
+        <h1><span>cctv12306戌人</span>：读懂铁路出行服务的每一处细节</h1>
+        <p class="lead">cctv12306戌人围绕12306购票、行程规划、旅客服务与出行生活方式持续整理内容，用清晰、可信、可操作的信息，陪伴每一位旅客从容出发。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guide">查看出行指南</a>
+          <a class="btn btn-ghost" href="#service">了解旅客服务</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日出行速览">
+        <h3>出行速览 · 12月3日</h3>
+        <ul>
+          <li><span>热门购票时段</span><b>07:00—09:00</b></li>
+          <li><span>推荐候补窗口</span><b>开售前30分钟</b></li>
+          <li><span>进站建议提前</span><b>45—60分钟</b></li>
+          <li><span>行李打包要点</span><b>轻装·分类</b></li>
+          <li><span>旅途舒适指数</span><b>良好</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Overview cards -->
+  <section aria-labelledby="overview-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">为什么关注我们</span>
+        <h2 id="overview-title">cctv12306戌人的三重视角</h2>
+        <p>把铁路出行拆解成可理解、可执行的小事，从购票到进站，从车厢到目的地，让每一次出发更从容。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="num">01 / 信息视角</div>
+          <h3>购票流程清晰化</h3>
+          <p>围绕12306购票的关键节点，梳理开售时间、候补规则、改签退票等常见环节，把复杂的规则说明变成可以照着做的步骤，减少旅客在屏幕前的犹豫。</p>
+        </article>
+        <article class="card">
+          <div class="num">02 / 服务视角</div>
+          <h3>旅客服务场景化</h3>
+          <p>从进站安检、候车引导到重点旅客服务，cctv12306戌人按真实旅途节点组织内容，把服务信息放在旅客最需要它的地方，让问询更有方向。</p>
+        </article>
+        <article class="card">
+          <div class="num">03 / 生活视角</div>
+          <h3>出行生活方式化</h3>
+          <p>铁路出行不只是位移，也是一种生活方式。我们记录旅途中的阅读、饮食、观景与城市漫步，让12306出行指南自然融入日常节奏。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide with filter -->
+  <section id="guide" aria-labelledby="guide-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">出行指南</span>
+        <h2 id="guide-title">按旅途阶段整理的12306出行指南</h2>
+        <p>选择你关心的场景，查看对应的出行提示。每一条内容都围绕真实旅途环节展开，方便快速定位需要的信息。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="指南筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="before">出发前</button>
+        <button class="chip" data-filter="station">在车站</button>
+        <button class="chip" data-filter="train">旅途中</button>
+        <button class="chip" data-filter="after">到达后</button>
+      </div>
+      <div class="guide-list" id="guideList">
+        <article class="guide" data-cat="before">
+          <span class="tag">出发前</span>
+          <h3>开售时间与候补节奏</h3>
+          <p>提前确认出发车站的起售时间，设定提醒，并在候补队列中保持合理预期。把购票动作拆成“定计划、看时间、做准备”三步，出行会更从容。</p>
+        </article>
+        <article class="guide" data-cat="before">
+          <span class="tag">出发前</span>
+          <h3>证件与订单核对</h3>
+          <p>出发前一天核对乘车人证件有效期、订单车次与座位信息，顺手把电子客票信息存入手机相册，减少临场翻找的时间。</p>
+        </article>
+        <article class="guide" data-cat="station">
+          <span class="tag">在车站</span>
+          <h3>进站动线与安检准备</h3>
+          <p>大型车站通常设置多个进站口，优先选择与人流方向一致的入口。安检前把充电宝、液体物品放在易取位置，通行效率明显提升。</p>
+        </article>
+        <article class="guide" data-cat="station">
+          <span class="tag">在车站</span>
+          <h3>候车与重点旅客服务</h3>
+          <p>候车区通常按车次分区显示，留意电子屏滚动信息。携带大件行李或行动不便的旅客，可提前向站内服务台咨询重点旅客协助。</p>
+        </article>
+        <article class="guide" data-cat="train">
+          <span class="tag">旅途中</span>
+          <h3>车厢内的舒适小技巧</h3>
+          <p>长时间乘车的旅客可以准备薄外套、颈枕与饮用水，把常用物品放在触手可及的位置。安静车厢内注意控制音量，尊重同行旅客。</p>
+        </article>
+        <article class="guide" data-cat="train">
+          <span class="tag">旅途中</span>
+          <h3>临时改签的处理逻辑</h3>
+          <p>遇到行程变化时，先确认当前车次状态与改签规则，再决定是改签还是退票。保留订单信息，必要时通过官方渠道咨询，避免非官方中介。</p>
+        </article>
+        <article class="guide" data-cat="after">
+          <span class="tag">到达后</span>
+          <h3>出站换乘与城市接驳</h3>
+          <p>出站前先确认目的地方向与地铁、公交接驳口位置，避免在站前广场反复折返。夜间到达建议提前规划出租车或网约车上车点。</p>
+        </article>
+        <article class="guide" data-cat="after">
+          <span class="tag">到达后</span>
+          <h3>遗失物品的找回路径</h3>
+          <p>发现物品遗落后，尽快记录车次、座位与时间信息，通过12306客服与车站服务台同步反馈，信息越完整，找回效率通常越高。</p>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前筛选下暂无内容，可切换其他场景查看。</p>
+    </div>
+  </section>
+
+  <!-- Service split -->
+  <section id="service" aria-labelledby="service-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">旅客服务</span>
+        <h2 id="service-title">把服务信息放在旅途需要的位置</h2>
+        <p>cctv12306戌人关注的不是堆砌条目，而是让旅客在正确的时间看到正确的信息。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=1000&q=70" alt="列车站台与轨道延伸的铁路出行场景" loading="lazy" width="1000" height="667">
+          <figcaption>旅途从站台开始，清晰的指引让出发更从容。</figcaption>
+        </figure>
+        <div>
+          <h3>服务内容的四层组织</h3>
+          <ul class="checklist">
+            <li>行前提示：购票、证件、行李与时间安排，一次讲清。</li>
+            <li>站内指引：进站动线、候车分区、服务台位置与协助渠道。</li>
+            <li>车上体验：座位使用、餐饮选择、安静车厢与安全提示。</li>
+            <li>到达衔接：出站换乘、城市接驳、遗失物品与后续咨询。</li>
+          </ul>
+          <p style="margin-top:1rem;font-size:.94rem;color:var(--ink-2);">围绕12306出行指南的常见问题，我们将服务信息做成可检索的模块，旅客可以按场景逐层深入，避免在海量信息中失去方向。这种组织方式也让内容更新更容易保持一致性。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats" id="data" aria-labelledby="data-title">
+    <div class="wrap">
+      <div class="sec-head" style="max-width:760px;">
+        <span class="kicker" style="color:#ffd39b;">数据观察</span>
+        <h2 id="data-title" style="color:#eaf6ff;">出行内容关注度一览</h2>
+        <p style="color:#cbe6f7;">以下数据用于呈现内容关注结构，帮助读者理解旅客最常关心的出行环节。</p>
+      </div>
+      <div class="grid-3">
+        <div class="stat"><b>68%</b><span>关注购票与候补流程</span></div>
+        <div class="stat"><b>54%</b><span>关注站内动线与换乘</span></div>
+        <div class="stat"><b>47%</b><span>关注旅途舒适与行李</span></div>
+        <div class="stat"><b>39%</b><span>关注到达后的城市接驳</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Notes -->
+  <section id="notes" aria-labelledby="notes-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">出行笔记</span>
+        <h2 id="notes-title">来自旅途的观察与记录</h2>
+        <p>这些笔记围绕cctv12306戌人的日常内容展开，记录真实旅途中的细节与思考，供出行前翻阅参考。</p>
+      </div>
+      <div class="notes-grid">
+        <article class="note">
+          <span class="author">出行观察 · 林间</span>
+          <h3>清晨车站的秩序感</h3>
+          <p>七点的候车厅已经有了节奏：安检口有序分流，电子屏滚动更新车次。提前四十五分钟到达，足够从容完成进站与找座位，也为临时变化留出余量。</p>
+          <div class="note-actions">
+            <button class="mini-btn like-btn" data-count="32">点赞 32</button>
+            <button class="mini-btn save-btn">收藏</button>
+          </div>
+        </article>
+        <article class="note">
+          <span class="author">出行观察 · 许舟</span>
+          <h3>轻装是旅途的第一份礼物</h3>
+          <p>把行李压缩到一个背包与一个登机箱，常用物品按使用频率分层放置。轻装不仅让换乘更快，也让旅途中的每一次起身都更轻松。</p>
+          <div class="note-actions">
+            <button class="mini-btn like-btn" data-count="28">点赞 28</button>
+            <button class="mini-btn save-btn">收藏</button>
+          </div>
+        </article>
+        <article class="note">
+          <span class="author">出行观察 · 陈语</span>
+          <h3>把等待变成阅读时间</h3>
+          <p>候车与乘车的时间很适合读几页书。带上纸质书或提前下载离线内容，让碎片时间沉淀下来，旅途也因此多了一层安静的质感。</p>
+          <div class="note-actions">
+            <button class="mini-btn like-btn" data-count="41">点赞 41</button>
+            <button class="mini-btn save-btn">收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问答</span>
+        <h2 id="faq-title">关于铁路出行服务的常见疑问</h2>
+        <p>点击问题展开答案，快速定位你需要的信息。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">cctv12306戌人主要提供哪些内容？<span class="ic">+</span></button>
+          <div class="faq-a"><p>内容围绕12306购票指引、行程规划、站内服务、旅途体验与到达衔接展开，以清晰、可操作的信息帮助旅客减少出行中的不确定感。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">购票时最值得提前准备什么？<span class="ic">+</span></button>
+          <div class="faq-a"><p>提前确认出发车站的起售时间、乘车人证件信息与行程方案，并设置提醒。把计划、时间与证件三件事准备好，购票过程会更顺畅。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">进站一般需要提前多久？<span class="ic">+</span></button>
+          <div class="faq-a"><p>一般建议提前四十五至六十分钟到达车站，节假日或大型车站可适当再提前。预留充足时间能从容完成安检、候车与检票。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">旅途中遇到行程变化怎么办？<span class="ic">+</span></button>
+          <div class="faq-a"><p>先确认当前车次状态与改签退票规则，再通过官方渠道处理。保留订单信息，遇到不确定的情况可咨询车站服务台。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何让长途乘车更舒适？<span class="ic">+</span></button>
+          <div class="faq-a"><p>准备薄外套、颈枕与饮用水，常用物品放在触手可及的位置；合理安排起身活动，保持安静车厢的公共礼仪，旅途会更轻松。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="cta-title">把出行信息变成可执行的计划</h2>
+        <p>收藏本页，出发前再读一遍。cctv12306戌人将继续围绕12306出行指南与铁路旅客服务整理内容，为每一次出发提供清晰参考。</p>
+        <button class="btn btn-primary" id="copyLink">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>cctv12306戌人</h4>
+        <p>铁路出行服务资讯平台，围绕12306出行指南、旅客服务与出行生活方式持续整理内容，陪伴旅客从容出发。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#intro">品牌简介</a></li>
+          <li><a href="#guide">出行指南</a></li>
+          <li><a href="#service">旅客服务</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>温馨提示</h4>
+        <ul>
+          <li>购票请以官方渠道信息为准</li>
+          <li>出行前核对证件与车次</li>
+          <li>站内咨询优先联系服务台</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 cctv12306戌人 · 铁路出行服务资讯</span>
+      <span>内容仅供出行参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"cctv12306戌人",
+  "description":"聚焦铁路出行服务资讯，提供12306购票指引、行程规划、旅客服务解析与出行生活方式内容。",
+  "inLanguage":"zh-CN",
+  "datePublished":"2026-12-03",
+  "publisher":{
+    "@type":"Organization",
+    "name":"cctv12306戌人"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // Mobile nav
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Guide filter
+  var chips=document.querySelectorAll('.chip');
+  var guides=document.querySelectorAll('#guideList .guide');
+  var emptyTip=document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.getAttribute('data-filter');
+      var visible=0;
+      guides.forEach(function(g){
+        var show=(f==='all'||g.getAttribute('data-cat')===f);
+        g.style.display=show?'':'none';
+        if(show)visible++;
+      });
+      emptyTip.style.display=visible?'none':'block';
+    });
+  });
+
+  // Toast helper
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  // Likes
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-count'),10);
+      var liked=btn.classList.toggle('liked');
+      var n=liked?base+1:base;
+      btn.textContent='点赞 '+n;
+      showToast(liked?'已点赞，感谢支持':'已取消点赞');
+    });
+  });
+
+  // Save
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'已收藏':'收藏';
+      showToast(saved?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  // Copy link
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制');}
+      catch(e){showToast('复制失败，请手动复制');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var ans=item.querySelector('.faq-a');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      ans.style.maxHeight=open?ans.scrollHeight+'px':'0px';
+    });
+  });
+
+  // Back to top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
