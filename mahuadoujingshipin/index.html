@@ -1,0 +1,889 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>麻花豆精视频_短剧创作品牌_精剪内容平台</title>
+<meta name="description" content="麻花豆精视频是专注短剧创作与精剪内容出品的品牌，提供剧集、幕后纪实、创作公开课与创作者合作计划，讲述麻花豆精视频的创作方法与都市生活故事。">
+<meta name="keywords" content="麻花豆精视频,短剧创作,精剪内容,都市短剧,创作者计划">
+<link rel="canonical" href="https://www.mahuadou-video.example/">
+<meta property="og:title" content="麻花豆精视频_短剧创作品牌_精剪内容平台">
+<meta property="og:description" content="麻花豆精视频专注短剧创作与精剪内容出品，记录剧集、幕后与创作者故事。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231d4b46'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='%23f2c14e'%3E麻%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#1d4b46;
+  --brand-2:#2f7a6d;
+  --accent:#f2c14e;
+  --accent-2:#e07a5f;
+  --ink:#17302e;
+  --ink-soft:#4a6360;
+  --bg:#f4f7f4;
+  --card:#ffffff;
+  --line:#dbe5e0;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,48,46,.08);
+  --shadow-lg:0 18px 46px rgba(23,48,46,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--brand)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.4vw,2.9rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.8vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;
+  color:var(--brand-2);font-weight:700;text-transform:uppercase;
+  border-left:3px solid var(--accent);padding-left:.6em;margin-bottom:.7em;
+}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:999}
+.skip:focus{left:1rem;top:1rem}
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,247,244,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.75rem 0;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:1.15rem;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;letter-spacing:.04em;
+}
+.logo:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:6px}
+.logo .dot{
+  width:30px;height:30px;border-radius:9px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:var(--accent);display:grid;place-items:center;font-size:.95rem;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:.9rem;color:var(--brand);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.93rem;
+  color:var(--ink-soft);font-weight:500;transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#e3ede9;color:var(--brand)}
+nav.main a.active{background:var(--brand);color:#fff}
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#1d4b46 0%,#265d55 55%,#2f7a6d 100%);
+  color:#eaf3f0;padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.6rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-90px;width:420px;height:420px;
+  background:radial-gradient(circle,rgba(242,193,78,.32),transparent 65%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:2}
+.hero h1{color:#fff}
+.hero h1 span{color:var(--accent)}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#cfe2dc;max-width:34em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;padding:0;list-style:none}
+.hero-tags li{
+  font-size:.8rem;padding:.32rem .8rem;border-radius:999px;
+  border:1px solid rgba(242,193,78,.5);color:#f6e2ac;background:rgba(242,193,78,.08);
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn-primary{background:var(--accent);color:#2b2410;box-shadow:0 8px 20px rgba(242,193,78,.28)}
+.btn-primary:hover{background:#ffd166;color:#2b2410}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#eaf3f0;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.18)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1rem 1.1rem .9rem;
+  background:linear-gradient(transparent,rgba(12,29,27,.85));font-size:.85rem;color:#dcebe6;
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;
+  margin-top:2.4rem;padding-top:1.6rem;border-top:1px solid rgba(255,255,255,.18);
+  position:relative;z-index:2;
+}
+.hero-stats div strong{display:block;font-size:clamp(1.4rem,3vw,1.9rem);color:var(--accent);line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:#bcd4cd}
+/* ---------- sections ---------- */
+section{padding:clamp(2.6rem,5.5vw,4.2rem) 0}
+section.alt{background:#eef4f1}
+.sec-head{max-width:46em;margin-bottom:2rem}
+.sec-head p{color:var(--ink-soft);margin:0}
+/* grid cards */
+.cards{display:grid;gap:1.4rem}
+.cards.three{grid-template-columns:repeat(3,1fr)}
+.cards.two{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:0;overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#bcd3cc}
+.card:focus-within{border-color:var(--brand-2);box-shadow:var(--shadow-lg)}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.05)}
+.badge{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(23,48,46,.82);color:var(--accent);
+  font-size:.72rem;padding:.22rem .6rem;border-radius:999px;letter-spacing:.05em;
+}
+.card-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.4em}
+.card-body p{color:var(--ink-soft);font-size:.92rem;margin-bottom:1em}
+.card-meta{display:flex;align-items:center;gap:.6rem;font-size:.78rem;color:#708a86;margin-top:auto}
+.card-actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#f8fbf9;color:var(--ink-soft);
+  border-radius:999px;padding:.3rem .8rem;font-size:.79rem;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.mini-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini-btn.liked{background:#fbe6e0;border-color:var(--accent-2);color:#a8462c}
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  font-size:.86rem;color:var(--ink-soft);cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-row input{
+  flex:1 1 220px;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-row input:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2)}
+.empty-hint{color:#8ba19d;font-size:.9rem;padding:.6rem 0;display:none}
+/* about split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.fact-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.fact-list li{
+  display:flex;gap:.8rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.75rem 1rem;font-size:.92rem;
+}
+.fact-list strong{color:var(--brand);flex:none}
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;border-left:2px solid #cfe0da;margin-left:.6rem}
+.timeline li{position:relative;padding:0 0 1.6rem 1.6rem}
+.timeline li::before{
+  content:"";position:absolute;left:-8px;top:.45rem;width:14px;height:14px;border-radius:50%;
+  background:var(--accent);border:3px solid var(--bg);
+}
+.timeline time{font-size:.8rem;font-weight:700;color:var(--brand-2);letter-spacing:.05em}
+.timeline h3{margin:.15em 0 .25em;font-size:1.03rem}
+.timeline p{font-size:.9rem;color:var(--ink-soft);margin:0}
+/* quote */
+.quote{
+  background:linear-gradient(135deg,#1d4b46,#2f7a6d);color:#e9f3ef;border-radius:20px;
+  padding:clamp(1.8rem,4vw,2.8rem);position:relative;overflow:hidden;
+}
+.quote p{font-size:clamp(1.02rem,2vw,1.25rem);line-height:1.85;margin:0 0 .9rem;color:#f0f7f4}
+.quote cite{font-style:normal;font-size:.86rem;color:var(--accent)}
+/* faq */
+.faq{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+.faq-q .ic{color:var(--brand-2);transition:transform .25s;flex:none}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{color:var(--ink-soft);font-size:.92rem;padding-top:0;margin:0 0 1rem}
+.faq-item.open .faq-a{max-height:420px}
+/* news */
+.news-list{list-style:none;padding:0;margin:0;display:grid;gap:.9rem}
+.news-list li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.9rem 1.1rem;display:flex;gap:1rem;align-items:baseline;flex-wrap:wrap;
+  transition:border-color .2s,transform .2s;
+}
+.news-list li:hover{border-color:#bcd3cc;transform:translateX(3px)}
+.news-list time{font-size:.78rem;color:var(--brand-2);font-weight:700;letter-spacing:.04em;flex:none}
+.news-list span{font-size:.93rem;color:var(--ink-soft)}
+/* cta */
+.cta{
+  background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);
+  padding:clamp(1.8rem,4vw,2.8rem);display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta ul{margin:.6rem 0 1.2rem;padding-left:1.1rem;color:var(--ink-soft);font-size:.93rem}
+.cta ul li{margin-bottom:.35rem}
+/* footer */
+footer.site{background:#132a28;color:#b8ccc7;padding:clamp(2.2rem,4.5vw,3.2rem) 0 1.4rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:2rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer.site a{color:#b8ccc7}
+footer.site a:hover{color:var(--accent)}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.foot-bottom{
+  margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8ba39e;
+}
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#17302e;color:#eaf3f0;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+  box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(12,29,27,.55);display:none;place-items:center;
+  z-index:180;padding:1.2rem;
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem 1.6rem 1.4rem;
+  box-shadow:var(--shadow-lg);position:relative;
+}
+.modal-box h3{margin-top:0}
+.modal-box p{font-size:.92rem;color:var(--ink-soft)}
+.modal-close{
+  position:absolute;right:.9rem;top:.7rem;border:0;background:none;font-size:1.3rem;
+  cursor:pointer;color:#7d9591;line-height:1;
+}
+.modal-close:focus-visible{outline:2px solid var(--brand-2);border-radius:4px}
+.top-btn{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);cursor:pointer;
+  box-shadow:var(--shadow);display:grid;place-items:center;font-size:1.05rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:90;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{transform:translateY(-3px)}
+.top-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{max-width:620px}
+  .cards.three{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .nav-toggle{display:inline-block}
+  nav.main{
+    display:none;width:100%;margin-left:0;border-top:1px solid var(--line);
+    padding-top:.6rem;margin-top:.4rem;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{padding:.6rem .8rem;border-radius:10px}
+  .cards.three,.cards.two{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr;gap:.9rem;text-align:left}
+  .hero-stats div{display:flex;align-items:baseline;gap:.6rem}
+  .hero-stats div strong{font-size:1.3rem}
+  .foot-grid{grid-template-columns:1fr}
+  .search-row input{flex-basis:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot">麻</span>麻花豆精视频</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">品牌介绍</a></li>
+        <li><a href="#works">精选剧集</a></li>
+        <li><a href="#craft">创作方法</a></li>
+        <li><a href="#news">品牌动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">创作者计划</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">Mahuadou · 精剪内容品牌</span>
+          <h1>麻花豆精视频，把生活里的小故事<span>剪成好内容</span></h1>
+          <p class="lead">麻花豆精视频是一个以短剧创作与精剪内容为核心的品牌。我们相信，一集几分钟的影像也能承载真实人物与细腻情绪。从剧本围读到成片剪辑，麻花豆精视频用扎实的创作流程，记录都市生活里值得被看见的瞬间。</p>
+          <ul class="hero-tags">
+            <li>都市短剧</li>
+            <li>精剪叙事</li>
+            <li>幕后纪实</li>
+            <li>创作者合作</li>
+          </ul>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#works">观看精选剧集</a>
+            <a class="btn btn-ghost" href="#join">加入创作者计划</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1000&q=70" alt="麻花豆精视频创作团队在剪辑室讨论短剧精剪方案" width="1000" height="750" loading="eager">
+          <figcaption>麻花豆精视频剪辑室：一集短剧平均经历 11 轮精剪打磨。</figcaption>
+        </figure>
+      </div>
+      <div class="hero-stats">
+        <div><strong>140+</strong><span>短剧与精剪作品</span></div>
+        <div><strong>8600万</strong><span>累计内容播放</span></div>
+        <div><strong>260位</strong><span>合作创作者</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="eyebrow">品牌介绍</span>
+          <h2>麻花豆精视频是谁</h2>
+          <p>麻花豆精视频成立于城市生活的缝隙之间：一间不大的剪辑室、几台相机、一群愿意为一句台词反复推敲的年轻人。品牌以短剧创作为起点，逐步形成剧集出品、精剪内容制作、幕后纪实与创作教学四条业务线，让“麻花豆精视频”这四个字成为稳定内容质量的代名词。</p>
+          <p>我们不追求铺张的场面，而是把力气放在节奏、表演与声音上。麻花豆精视频的每一部作品都遵循同一套精剪标准：开场三十秒建立人物处境，中段至少一个情绪转折，结尾留一处值得回味的空白。正因为克制，麻花豆精视频的短剧在移动端观看时更显完整。</p>
+          <ul class="fact-list">
+            <li><strong>内容方向</strong><span>都市生活、职场关系、家庭日常、青年成长</span></li>
+            <li><strong>制作方式</strong><span>自建剧本工坊，导演与剪辑师全程参与前期</span></li>
+            <li><strong>发布节奏</strong><span>每周更新两集短剧，每月一期幕后纪实</span></li>
+            <li><strong>合作模式</strong><span>联合出品、定制短剧、创作者共创三种路径</span></li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1000&q=70" alt="麻花豆精视频团队成员在拍摄现场调整机位与灯光" width="1000" height="700" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section class="alt" id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">精选剧集</span>
+        <h2>麻花豆精视频近期作品</h2>
+        <p>按题材筛选，看看麻花豆精视频最近在讲什么样的故事。点击标签即可过滤，作品标签与内容一一对应。</p>
+      </div>
+      <div class="search-row">
+        <input type="search" id="workSearch" placeholder="搜索剧集名称或关键词，例如：通勤、合租" aria-label="搜索麻花豆精视频剧集">
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="剧集题材筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="都市">都市</button>
+        <button class="chip" data-filter="职场">职场</button>
+        <button class="chip" data-filter="家庭">家庭</button>
+        <button class="chip" data-filter="成长">成长</button>
+      </div>
+      <div class="cards three" id="workGrid">
+        <article class="card" data-cat="都市" data-keywords="通勤 地铁 都市 短剧">
+          <div class="card-media">
+            <span class="badge">都市 · 6集</span>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="麻花豆精视频都市短剧《晚班地铁》中的城市夜景画面" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>《晚班地铁》</h3>
+            <p>末班地铁的六段相遇，麻花豆精视频用四分钟一集讲完陌生人的善意。精剪上刻意保留环境声，让车厢的晃动成为叙事的一部分。</p>
+            <div class="card-meta"><span>都市生活</span><span>·</span><span>2026 秋季</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="128">赞 128</button>
+              <button class="mini-btn save">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="职场" data-keywords="职场 会议室 提案 短剧">
+          <div class="card-media">
+            <span class="badge">职场 · 8集</span>
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=70" alt="麻花豆精视频职场短剧《提案之间》的办公室会议场景" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>《提案之间》</h3>
+            <p>一场提案汇报的前后四十八小时。麻花豆精视频把镜头对准会议桌上被反复修改的稿子，节奏紧凑，却留足人物呼吸的间隙。</p>
+            <div class="card-meta"><span>职场关系</span><span>·</span><span>2026 夏季</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="96">赞 96</button>
+              <button class="mini-btn save">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="家庭" data-keywords="家庭 厨房 年夜饭 短剧">
+          <div class="card-media">
+            <span class="badge">家庭 · 5集</span>
+            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=800&q=70" alt="麻花豆精视频家庭短剧《一碗汤的距离》中的厨房场景" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>《一碗汤的距离》</h3>
+            <p>母女之间的沉默与和解，被麻花豆精视频放进同一间厨房。汤沸腾的声音替代台词，成为这一季最温柔的精剪处理。</p>
+            <div class="card-meta"><span>家庭日常</span><span>·</span><span>2026 春季</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="210">赞 210</button>
+              <button class="mini-btn save">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="成长" data-keywords="成长 毕业 青春 短剧">
+          <div class="card-media">
+            <span class="badge">成长 · 7集</span>
+            <img src="https://images.unsplash.com/photo-1519452575417-564c1401ecc0?auto=format&fit=crop&w=800&q=70" alt="麻花豆精视频成长题材短剧《慢半拍》的校园走廊画面" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>《慢半拍》</h3>
+            <p>毕业前夕的两个人，一个急着向前，一个习惯等待。麻花豆精视频用交叉剪辑呈现两条时间线，让成长有了可感知的速度差。</p>
+            <div class="card-meta"><span>青年成长</span><span>·</span><span>2026 春季</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="173">赞 173</button>
+              <button class="mini-btn save">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="都市" data-keywords="合租 都市 生活 短剧">
+          <div class="card-media">
+            <span class="badge">都市 · 6集</span>
+            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=70" alt="麻花豆精视频都市短剧《三号合租房》的客厅生活场景" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>《三号合租房》</h3>
+            <p>三个陌生人共享同一间客厅。麻花豆精视频用固定机位记录家具的移动，暗示关系在无声中发生变化，精剪版本保留了全部生活噪音。</p>
+            <div class="card-meta"><span>都市生活</span><span>·</span><span>2025 冬季</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="142">赞 142</button>
+              <button class="mini-btn save">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="职场" data-keywords="职场 夜班 便利店 短剧">
+          <div class="card-media">
+            <span class="badge">职场 · 4集</span>
+            <img src="https://images.unsplash.com/photo-1604719312566-8912e9227c6a?auto=format&fit=crop&w=800&q=70" alt="麻花豆精视频职场短剧《夜班便利店》的深夜店铺灯光" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>《夜班便利店》</h3>
+            <p>深夜班次的两个人，用货架整理的动作完成交流。麻花豆精视频在这部短剧中尝试几乎无对白的叙事，靠声音与光线推进。</p>
+            <div class="card-meta"><span>职场关系</span><span>·</span><span>2025 冬季</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="88">赞 88</button>
+              <button class="mini-btn save">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有匹配的剧集，换个关键词试试，或点击“全部”查看麻花豆精视频的全部作品。</p>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section id="craft">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">创作方法</span>
+        <h2>麻花豆精视频的精剪标准</h2>
+        <p>“精剪”不是把画面剪短，而是让每一秒都承担叙事任务。以下四步，是麻花豆精视频每部作品都会走完的创作流程。</p>
+      </div>
+      <div class="cards two">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=70" alt="麻花豆精视频剧本工坊中写满批注的剧本页面" width="900" height="560" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>一、剧本工坊：先把话说清</h3>
+            <p>麻花豆精视频的剧本会先经历三轮朗读。导演、剪辑师与编剧同坐一桌，把读起来别扭的句子全部划掉。精剪的起点其实在纸上：台词越干净，后期越有余地。我们要求每个短剧剧本都能用一句话说清人物想要什么、又为什么得不到。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="麻花豆精视频拍摄现场使用的摄影机与监视器设备" width="900" height="560" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>二、现场拍摄：为剪辑预留空间</h3>
+            <p>麻花豆精视频坚持每场戏至少两个机位，并额外拍摄一组空镜与手部特写。这些素材在后期往往成为转场的关键。拍摄现场不做过度调度，演员可以在规定走位内自由调整语速，让表演保留真实的停顿。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=70" alt="麻花豆精视频剪辑师在时间线上调整短剧节奏" width="900" height="560" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>三、精剪打磨：节奏先于技巧</h3>
+            <p>初剪完成后，麻花豆精视频会做一次“静音观看”：关掉声音只看画面，检查信息是否完整。随后再单独听声音，确认情绪是否成立。两轮之后才进入调色与混音。我们很少使用花哨转场，因为克制的剪辑更能让观众留在故事里。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=900&q=70" alt="麻花豆精视频声音工作室中的混音台与监听设备" width="900" height="560" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>四、声音与调色：让情绪落地</h3>
+            <p>麻花豆精视频设有独立的声音小组，环境声全部取自真实场景。调色遵循“低饱和、高对比”的统一基调，避免过度滤镜。成片发布前还会做一次移动端小屏测试，确保在手机亮度下画面层次依然清晰。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section class="alt">
+    <div class="wrap">
+      <div class="quote">
+        <span class="eyebrow" style="color:#f2c14e;border-color:#f2c14e">创作者说</span>
+        <p>“在麻花豆精视频，我第一次觉得剪辑不是把素材拼起来，而是在替人物决定什么时候沉默。我们为一集四分钟的短剧反复看了三十多遍，最后只改了一个切点，整场戏就通了。”</p>
+        <cite>—— 麻花豆精视频合作剪辑师 · 林知远</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">品牌动态</span>
+        <h2>麻花豆精视频近期资讯</h2>
+        <p>来自品牌与创作团队的最新消息，记录麻花豆精视频在内容与协作上的每一步。</p>
+      </div>
+      <ul class="news-list">
+        <li><time datetime="2026-11-26">2026.11.26</time><span>麻花豆精视频冬季短剧单元《冷空气来临前》完成精剪，共 6 集，将于十二月上线。</span></li>
+        <li><time datetime="2026-11-12">2026.11.12</time><span>麻花豆精视频与三家城市影像空间达成联合放映合作，首批展映《晚班地铁》与《一碗汤的距离》。</span></li>
+        <li><time datetime="2026-10-30">2026.10.30</time><span>创作者计划第六期开放报名，麻花豆精视频提供剧本辅导、剪辑工作台与成片发行支持。</span></li>
+        <li><time datetime="2026-10-08">2026.10.08</time><span>麻花豆精视频发布《移动端短剧精剪白皮书》，整理近两年 140 余部作品的节奏数据。</span></li>
+        <li><time datetime="2026-09-19">2026.09.19</time><span>幕后纪实《剪到最后一秒》上线，完整呈现麻花豆精视频一部短剧从围读到定剪的全过程。</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- TIMELINE / 简介延伸 -->
+  <section>
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="eyebrow">发展脉络</span>
+          <h2>麻花豆精视频的成长路径</h2>
+          <p>从一间剪辑室到完整的创作体系，麻花豆精视频始终保持小团队的判断力：由同一个人负责从剧本到成片的审美一致性，再由不同专业的人把每个环节做扎实。</p>
+          <ol class="timeline">
+            <li><time>2021</time><h3>剪辑室起步</h3><p>三名成员组成麻花豆精视频的初始团队，以短片精剪与配乐改编积累第一批作品。</p></li>
+            <li><time>2022</time><h3>首部短剧上线</h3><p>《窗边的第二张椅子》完成，确立麻花豆精视频以生活细节切入叙事的创作方向。</p></li>
+            <li><time>2023</time><h3>成立剧本工坊</h3><p>麻花豆精视频开始系统培养编剧与剪辑协同的工作方法，作品更新趋于稳定。</p></li>
+            <li><time>2025</time><h3>创作者计划启动</h3><p>向外部创作者开放制作资源，麻花豆精视频由出品方延伸为协作平台。</p></li>
+            <li><time>2026</time><h3>精剪标准公开</h3><p>麻花豆精视频整理并公开精剪流程，与更多团队共享内容质量的经验。</p></li>
+          </ol>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=1000&q=70" alt="麻花豆精视频团队在小型放映空间进行作品内部观影" width="1000" height="760" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于麻花豆精视频的常见问题</h2>
+        <p>点击问题展开答案。若仍有疑问，可通过页脚邮箱联系麻花豆精视频的内容团队。</p>
+      </div>
+      <div class="faq" id="faqBox">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">麻花豆精视频主要做哪些类型的内容？<span class="ic">+</span></button>
+          <div class="faq-a"><p>麻花豆精视频以都市生活、职场关系、家庭日常与青年成长四类短剧为主，同时出品幕后纪实与创作公开课。所有内容均由品牌自有团队或合作创作者完成，统一执行精剪标准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">“精剪”具体指什么？<span class="ic">+</span></button>
+          <div class="faq-a"><p>在麻花豆精视频的工作流程里，精剪是初剪之后的深度打磨环节，包含静音观看、声音单独审听、节奏与切点微调、移动端小屏测试四道工序，目标是让每一集在手机上都能流畅看完。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与麻花豆精视频的创作者计划？<span class="ic">+</span></button>
+          <div class="faq-a"><p>创作者计划每季度开放一次报名，需提交一份短剧构思与过往作品。入选者可获得麻花豆精视频的剧本辅导、剪辑工作台使用权与成片发行支持，作品仍保留创作者署名。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品更新频率是怎样的？<span class="ic">+</span></button>
+          <div class="faq-a"><p>麻花豆精视频通常每周更新两集短剧，每月发布一期幕后纪实。遇到主题单元季会集中上线，具体排期会在品牌动态板块同步。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / JOIN -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="eyebrow">创作者计划</span>
+          <h2>和麻花豆精视频一起，把故事剪完</h2>
+          <p>如果你已经有剧本、片段或一个还没成形的想法，麻花豆精视频愿意提供从策划到成片的完整协作。我们看重的是观察力与耐心，而不是设备与预算。</p>
+          <ul>
+            <li>剧本围读与结构诊断，帮助故事立住人物</li>
+            <li>剪辑工作台开放，精剪标准全程可参照</li>
+            <li>成片发行与联合署名，作品被更多人看见</li>
+          </ul>
+          <div class="btn-row">
+            <button class="btn btn-primary" id="openJoin">提交合作意向</button>
+            <button class="btn btn-ghost" id="copyLink" style="border-color:var(--line);color:var(--brand)">复制本页链接</button>
+          </div>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=900&q=70" alt="麻花豆精视频创作者计划工作坊中成员围坐讨论剧本" width="900" height="700" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>麻花豆精视频</h3>
+        <p>以短剧创作与精剪内容为核心的品牌，记录生活里值得被看见的瞬间。用心写、用心拍、用心剪，是麻花豆精视频始终不变的三件事。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#works">精选剧集</a></li>
+          <li><a href="#craft">创作方法</a></li>
+          <li><a href="#news">品牌动态</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li><a href="#works">都市短剧</a></li>
+          <li><a href="#works">职场短剧</a></li>
+          <li><a href="#works">家庭短剧</a></li>
+          <li><a href="#craft">幕后纪实</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与合作</h3>
+        <ul>
+          <li>合作邮箱：hello@mahuadou-video.example</li>
+          <li>内容咨询：工作日 10:00–18:00</li>
+          <li><a href="#join">创作者计划报名入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 麻花豆精视频 · 保留所有权利</span>
+      <span>短剧创作 · 精剪内容 · 创作者协作</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="closeJoin" aria-label="关闭">×</button>
+    <h3 id="joinTitle">提交合作意向</h3>
+    <p>请将你的剧本梗概、团队介绍与联系方式发送至 hello@mahuadou-video.example，主题注明“创作者计划 + 作品名称”。麻花豆精视频内容团队会在五个工作日内回复。</p>
+    <p style="font-size:.84rem;color:#8ba19d;margin:0">提交前建议先浏览“创作方法”板块，了解麻花豆精视频的精剪标准。</p>
+    <div class="btn-row" style="margin-top:1rem">
+      <button class="btn btn-primary" id="joinOk">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"麻花豆精视频",
+  "description":"麻花豆精视频是专注短剧创作与精剪内容出品的品牌，提供都市短剧、幕后纪实与创作者合作计划。",
+  "url":"https://www.mahuadou-video.example/",
+  "logo":"https://www.mahuadou-video.example/logo.png",
+  "foundingDate":"2021",
+  "sameAs":["https://www.mahuadou-video.example/about"],
+  "makesOffer":{
+    "@type":"Offer",
+    "itemOffered":{
+      "@type":"Service",
+      "name":"短剧创作与精剪内容制作",
+      "description":"从剧本围读、拍摄到精剪打磨的完整短剧制作服务。"
+    }
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    });
+  });
+
+  /* 导航高亮 */
+  var navLinks = mainNav.querySelectorAll('a');
+  navLinks.forEach(function(link){
+    link.addEventListener('click', function(){
+      navLinks.forEach(function(l){ l.classList.remove('active'); });
+      link.classList.add('active');
+    });
+  });
+
+  /* 作品筛选 + 搜索 */
+  var chips = document.querySelectorAll('#filters .chip');
+  var cards = document.querySelectorAll('#workGrid .card');
+  var search = document.getElementById('workSearch');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = card.getAttribute('data-keywords') || '';
+      var title = card.querySelector('h3').textContent;
+      var text = (kw + ' ' + title).toLowerCase();
+      var okCat = (activeFilter === 'all') || (cat === activeFilter);
+      var okQ = q === '' || text.indexOf(q) !== -1;
+      var show = okCat && okQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    var liked = false;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      btn.classList.toggle('liked', liked);
+      btn.textContent = (liked ? '已赞 ' : '赞 ') + (liked ? base + 1 : base);
+      showToast(liked ? '已点赞这部麻花豆精视频作品' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.mini-btn.save').forEach(function(btn){
+    var saved = false;
+    btn.addEventListener('click', function(){
+      saved = !saved;
+      btn.classList.toggle('on', saved);
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏，稍后继续观看' : '已从收藏中移除');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqBox .faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      q.querySelector('.ic').textContent = isOpen ? '+' : '+';
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给创作伙伴');
+      }).catch(function(){
+        showToast('链接地址：' + url);
+      });
+    } else {
+      showToast('链接地址：' + url);
+    }
+  });
+
+  /* 投稿入口弹窗 */
+  var modal = document.getElementById('joinModal');
+  function openModal(){
+    modal.classList.add('open');
+    document.getElementById('closeJoin').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    document.getElementById('openJoin').focus();
+  }
+  document.getElementById('openJoin').addEventListener('click', openModal);
+  document.getElementById('closeJoin').addEventListener('click', closeModal);
+  document.getElementById('joinOk').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
